@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Instrument Serif", sans-serif;
+}
+
+main {
+  overflow: hidden;
+}
