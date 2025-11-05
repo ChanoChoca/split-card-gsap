@@ -315,14 +315,14 @@ export default function Home() {
               Juan
             </Link>
           </div>
-          <div className="hidden sm:block">
+          <div className="hidden lg:block">
             <div className="flex gap-10">
               <Link href="/servicios">Servicios</Link>
               <Link href="/trabajos-destacados">Trabajos destacados</Link>
               <Link href="/reviews">Reviews</Link>
             </div>
           </div>
-          <div className="hidden sm:block">
+          <div className="hidden lg:block">
             <div className="flex">
               <Link
                 href="/contactanos"
@@ -336,10 +336,10 @@ export default function Home() {
       </header>
       <main>
         <div
-          className="first-section flex flex-col justify-center h-dvh will-change-transform sticky top-1/2 left-1/2 -translate-y-1/2"
+          className="sticky top-0 left-0 h-screen flex flex-col justify-center"
           style={{ perspective: "1200px" }}
         >
-          <section className="relative h-[95vh] w-[90vw] mx-auto">
+          <section className="first-section relative h-[95vh] w-[90vw] mx-auto will-change-transform">
             <img
               src="/main.jpg"
               alt=""
@@ -391,7 +391,7 @@ export default function Home() {
             </div>
           </section>
         </div>
-        <section className="pin-section relative h-screen sm:h-screen z-1">
+        <section className="pin-section relative h-screen z-1">
           <div className="relative overflow-visible flex min-h-[95vh] w-[90%] mx-auto items-center bg-black">
             <div
               className="absolute inset-0 opacity-10 z-1"
